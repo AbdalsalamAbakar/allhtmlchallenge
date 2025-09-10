@@ -1,52 +1,68 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>12 - Use HTML5 Sematic tags for page structure</title>
-  </head>
-  <body>
-    <!-- Identify the main sections of your page, such as the header, main content area, and footer. -->
-    <!-- Replace any generic div tags that you used to structure your content with more specific HTML5 semantic tags such as header, nav, main, article, section, and footer. -->
-    <!-- Use the h1 tag to define the main heading of your page and use h2, h3, and so on to define subheadings. -->
 
-    <!-- header div -->
+<head>
+  <title>12 - Use HTML5 Sematic tags for page structure</title>
+</head>
+
+<body>
+  <!-- Identify the main sections of your page, such as the header, main content area, and footer. -->
+  <!-- Replace any generic div tags that you used to structure your content with more specific HTML5 semantic tags such as header, nav, main, article, section, and footer. -->
+  <!-- Use the h1 tag to define the main heading of your page and use h2, h3, and so on to define subheadings. -->
+
+  <!-- header div -->
+  <header>
     <div>
       <!-- page header -->
       <h1>Welcome to My First HTML5 Page</h1>
       <!-- navigation div -->
-      <div>
-        <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </div>
+      <nav>
+        <div>
+          <ul>
+            <li><a href="#1">Home</a></li>
+            <li><a href="#2">About</a></li>
+            <li><a href="#3">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
     </div>
-    <!-- main content div -->
+  </header>
+  <!-- main content div -->
+  <main>
     <div>
       <!-- Article div -->
-      <div>
+      <div id="1" style="width: 50%; height: 570px; background-color: blue;">
         <!-- Article sub-heading -->
         <h1>First Article</h1>
         <p>
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla et est
           nisi. Donec eget massa vel justo blandit commodo.
         </p>
+        <a href="#2">link to two</a>
       </div>
       <!-- Article div -->
-      <div>
+      <div id="2" style="width: 50%; height: 570px;; background-color: rgb(90, 90, 102);">
         <!-- Article sub-heading -->
-        <h1>Second Article</h1>
+        <article>
+          <h1>Second Article</h1>
+        </article>
         <p>
           Phasellus ullamcorper, nisi eget sollicitudin ultrices, justo nibh
           mattis urna, eu egestas libero nulla non nisl. Suspendisse iaculis,
           leo a dapibus rutrum, eros ante pulvinar elit, non euismod quam elit
           in elit.
         </p>
+        <a href="#3">link to three</a>
       </div>
     </div>
-    <!-- footer div -->
+  </main>
+  <!-- footer div -->
+  <footer id="3" style="width: 50%; height: 550px; background-color: rgb(20, 189, 147);">
     <div>
       <p>&copy; My First HTML5 Page. All rights reserved.</p>
+      <a href="#1">link to one</a>
     </div>
-  </body>
+  </footer>
+</body>
+
 </html>
