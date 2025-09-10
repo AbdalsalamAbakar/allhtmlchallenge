@@ -1,11 +1,15 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>22 - Add a fieldset and legend to your HTML form</title>
-  </head>
-  <body>
-    <!-- Add a fieldset and legend to your HTML form for all the contact information. -->
-    <form>
+
+<head>
+  <title>22 - Add a fieldset and legend to your HTML form</title>
+</head>
+
+<body>
+  <!-- Add a fieldset and legend to your HTML form for all the contact information. -->
+  <form>
+    <fieldset>
+      <legend>Contact Info</legend>
       <label for="name">Name:</label>
       <input type="text" id="name" name="name" />
       <br />
@@ -14,14 +18,16 @@
       <br />
       <label for="phone">Phone:</label>
       <input type="tel" id="phone" name="phone" />
-    </form>
-    <form action="">
-      <fieldset>
-        <legend>fieldset & legend</legend>
-        Name: <input type="text" value="name"><br>
-        Email: <input type="email" value="email"><br>
-        Phone: <input type="tel" value="phone"><br>
-      </fieldset>
-    </form>
-  </body>
+    </fieldset>
+  </form>
+  <form action="">
+    <fieldset>
+      <legend>fieldset & legend</legend>
+      Name: <input type="text" value="name"><br>
+      Email: <input type="email" value="email"><br>
+      Phone: <input type="tel" value="phone"><br>
+    </fieldset>
+  </form>
+</body>
+
 </html>
